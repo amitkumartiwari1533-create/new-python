@@ -35,7 +35,7 @@
 # print(a)
 
 # a=[12,67,13,82,34,55,10]
-# ass=a[0]
+
 # for j in range(len(a)-1):
 #     for i in range(1,len(a)-1):
 #         if a[i]>a[i+1]:
@@ -43,7 +43,7 @@
 # print(a)
 
 # a=[12,67,13,82,34,55,10]
-# ass=a[0]
+
 # for j in range(len(a)-1):
 #     for i in range(len(a)-1-j):
 #         if a[i]>a[i+1]:
